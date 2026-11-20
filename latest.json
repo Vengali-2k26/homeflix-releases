@@ -1,7 +1,7 @@
 {
-  "version": "1.7.0",
-  "notes": "HomeFlix 1.7.0\n- One-click updates: Admin > Updates checks for new versions and installs them with one click. A backup is made first, and if the new version does not start, the old one comes back by itself.\n- Android app for phones, tablets and Android TV (Account > Android app).\n- The version number is shown in the bottom-left corner; admins see when an update is available.\n- Windows: \"Restart now\" now restarts HomeFlix instead of stopping it.",
-  "url": "https://raw.githubusercontent.com/Vengali-2k26/homeflix-releases/main/downloads/1.7.0/HomeFlix-1.7.0.hfupdate",
-  "size": 726610,
-  "sha256": "6c7034e6fb41827ed2a05f4186eca681167b79251fc9e406b527a480f1d4ac63"
+  "version": "1.8.0",
+  "notes": "HomeFlix 1.8.0\n- Manage files (Admin > Libraries): a new switch per library that lets HomeFlix move and rename files there. Off by default. Nothing is ever deleted straight away: files go to a review folder first (inside each library, or one folder of your choice).\n- Duplicates: a Clean up button moves the extra copies into the review folder, so your library folder only has one. Put them back or delete them for good from the list below.\n- Tidy: Rename now fixes file names in the \"Title (Year)\" / \"Show - S01E02\" style, with subtitles, keeps watch history, and has an Undo. Titles taken from all-lowercase file names are now capitalised.\n- Storage: night-time shrinking re-encodes big older-format files to HEVC in the hours you choose, only while nobody is watching (it pauses when someone presses play). Each new copy is checked before it replaces the original; the original waits in the review folder and is deleted automatically after a number of days, or only when you click, as you choose in settings.\n- Linux: new command  sudo homeflix allow-changes \"/path/to/folder\"  gives HomeFlix permission to change files there.\n- Fixed: the \"change…\" library type menu and the music player's speed/sleep menus no longer appear stuck to the bottom of the screen.",
+  "url": "https://raw.githubusercontent.com/Vengali-2k26/homeflix-releases/main/downloads/1.8.0/HomeFlix-1.8.0.hfupdate",
+  "size": 752030,
+  "sha256": "7c7b36fdb8912a702529fc794c72d00812987b28ed371b5bfe4480c17f2bc54d"
 }
