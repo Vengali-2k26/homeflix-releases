@@ -1,0 +1,7 @@
+{
+  "version": "1.7.0",
+  "notes": "HomeFlix 1.7.0\n- One-click updates: Admin > Updates checks for new versions and installs them with one click. A backup is made first, and if the new version does not start, the old one comes back by itself.\n- Android app for phones, tablets and Android TV (Account > Android app).\n- The version number is shown in the bottom-left corner; admins see when an update is available.\n- Windows: \"Restart now\" now restarts HomeFlix instead of stopping it.",
+  "url": "https://raw.githubusercontent.com/Vengali-2k26/homeflix-releases/main/downloads/1.7.0/HomeFlix-1.7.0.hfupdate",
+  "size": 726610,
+  "sha256": "6c7034e6fb41827ed2a05f4186eca681167b79251fc9e406b527a480f1d4ac63"
+}
