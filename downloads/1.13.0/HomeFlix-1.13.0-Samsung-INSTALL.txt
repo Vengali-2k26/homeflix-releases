@@ -1,0 +1,54 @@
+HOMEFLIX FOR SAMSUNG TVs (2017 AND NEWER): INSTALLING IT ON YOUR OWN TV
+
+Samsung only installs apps signed with a certificate from your (free) Samsung account, so the app is signed and
+installed from your Windows PC with Samsung's Tizen Studio. The first time takes about 30-45 minutes; updates are
+quicker. HomeFlix-<version>-Samsung.zip holds the app's files (config.xml, index.html, icon.png).
+
+1. INSTALL TIZEN STUDIO ON YOUR PC (once)
+   - Download "Tizen Studio with IDE installer" from https://developer.tizen.org/development/tizen-studio/download
+     and install it.
+   - Open the Package Manager (it opens after installing). Under "Extension SDK" install
+     "TV Extensions" (the newest one) and "Samsung Certificate Extension".
+
+2. TURN ON DEVELOPER MODE ON THE TV (once)
+   - On the TV open the Apps panel. With the remote type  1 2 3 4 5  (on some remotes: press the 123 button first).
+   - Switch Developer mode ON, enter your PC's IP address (on the PC: open cmd, type ipconfig, look for IPv4
+     Address), press OK and restart the TV (hold the power button until it turns off and on).
+
+3. CONNECT THE PC TO THE TV
+   - In Tizen Studio open Tools > Device Manager. Click "Remote Device Manager", the + button, type the TV's IP
+     address (TV: Settings > General > Network > Network Status > IP Settings), save and switch the connection on.
+     The TV appears in the list.
+
+4. MAKE YOUR CERTIFICATE (once)
+   - Tools > Certificate Manager > + > Samsung > TV > give the profile a name (e.g. HomeFlix).
+   - Create a new author certificate (any name and password; keep the password), then sign in with your Samsung
+     account when asked.
+   - For the distributor certificate, keep the default privilege and make sure your TV is listed (its DUID is
+     read through Device Manager). Finish. This profile is now the active one.
+
+5. BUILD AND INSTALL THE APP
+   - Unzip HomeFlix-<version>-Samsung.zip to a folder, e.g. C:\HomeFlixTV
+   - File > Import > Tizen > Tizen Project, pick that folder, profile "tv-samsung", finish.
+   - Right-click the project > Run As > Tizen Web Application. Tizen Studio signs the app with your certificate,
+     installs it on the TV and starts it. It stays on the TV's Apps screen as "HomeFlix".
+   (Command line instead:  tizen package -t wgt -s HomeFlix -- C:\HomeFlixTV   then
+    tizen install -n HomeFlix.wgt -t <TV name from Device Manager>)
+
+6. FIRST START
+   - Type your HomeFlix server address (e.g. http://192.168.1.20:8097) and choose Connect.
+   - HomeFlix shows a code and a QR code. On your phone, sign in to HomeFlix, scan it (or open <server>/link)
+     and press Approve. The TV signs in by itself and stays signed in.
+   - Next time the app connects by itself. Press OK during "Connecting…" to change the server address.
+
+USING IT
+   - Arrows and OK to move and choose, Return goes back. In the player: OK, the play/pause, stop, fast-forward and
+     rewind buttons work; Return stops.
+   - The app opens HomeFlix's own TV mode, so it updates by itself whenever your HomeFlix server is updated.
+     You only need to reinstall the app if a future HomeFlix release says so.
+
+GOOD TO KNOW
+   - A certificate made for your TV only works on the TVs you added in step 4. To add another Samsung TV, turn on
+     its developer mode, connect it in Device Manager, and make the certificate again including it.
+   - Samsung's certificates are valid for a limited time; if Tizen Studio says the certificate expired, make a new
+     one in Certificate Manager (step 4) and install again.

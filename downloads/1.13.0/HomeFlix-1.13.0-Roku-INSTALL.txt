@@ -1,0 +1,33 @@
+HOMEFLIX FOR ROKU: INSTALLING IT ON YOUR OWN ROKU
+
+You install the app yourself with Roku's developer mode. It takes about 10 minutes the first time; after that,
+updating means uploading the new zip again.
+
+1. TURN ON DEVELOPER MODE (once)
+   On the Roku remote press, in order:  Home Home Home  Up Up  Right Left Right Left Right
+   A "Developer Settings" screen appears. Note the address it shows (like http://192.168.1.45), choose
+   "Enable installer and restart", accept the agreement and pick a password (write it down). The Roku restarts.
+
+2. INSTALL THE APP
+   - On a computer on the same network, open the address from step 1 in a browser (e.g. http://192.168.1.45).
+   - Sign in with user name  rokudev  and the password you picked.
+   - Click "Upload", choose HomeFlix-<version>-Roku.zip (don't unzip it), then click "Install with zip".
+   - The app opens on the TV. It is also on the Roku home screen as "HomeFlix" (with a "dev" label).
+
+3. FIRST START
+   - Type your HomeFlix server address with the remote (the same address you use in a browser at home,
+     for example http://192.168.1.20:8097) and choose Connect.
+   - The TV shows a code and a QR code. On your phone, sign in to HomeFlix, scan the QR code (or open
+     <server>/link) and press Approve. The TV signs in by itself and stays signed in.
+
+USING IT
+   - Arrows and OK to move and choose. Back goes back. * (star) on the home screen: Refresh, Sign out, Change server.
+   - In the player: OK pauses, left/right skips, * shows Roku's subtitle and audio options.
+   - Pick the sound track (language) on the title page, before pressing Play.
+   - At the end of an episode the next one starts after 10 seconds (OK to start now, Back to stop).
+
+GOOD TO KNOW
+   - Developer mode allows one side-loaded app at a time; installing another replaces HomeFlix.
+   - To update: repeat step 2 with the new zip. Your sign-in is kept.
+   - To remove it: open the address from step 1 and click "Delete", or turn developer mode off.
+   - HomeFlix sends videos the Roku can't play directly in a format it can (the HomeFlix computer does the work).
