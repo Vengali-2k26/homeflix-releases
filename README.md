@@ -2,12 +2,12 @@
 
 Downloads for **HomeFlix**, a self-hosted, Netflix-style media server for your own movies, TV shows, music and more.
 
-## Latest: 1.8.0
+## Latest: 1.9.0
 
-- [Windows](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.8.0/HomeFlix-1.8.0-Windows.zip)
-- [Linux Mint / Ubuntu / Debian](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.8.0/HomeFlix-1.8.0-LinuxMint.tar.gz)
-- [Other Linux](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.8.0/HomeFlix-1.8.0-Linux.tar.gz)
-- [Android app](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.8.0/HomeFlix-1.8.0-Android.apk)
+- [Windows](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.9.0/HomeFlix-1.9.0-Windows.zip)
+- [Linux Mint / Ubuntu / Debian](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.9.0/HomeFlix-1.9.0-LinuxMint.tar.gz)
+- [Other Linux](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.9.0/HomeFlix-1.9.0-Linux.tar.gz)
+- [Android app](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.9.0/HomeFlix-1.9.0-Android.apk)
 
 Older versions are in the [downloads](downloads) folder.
 
