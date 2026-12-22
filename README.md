@@ -2,14 +2,14 @@
 
 Downloads for **HomeFlix**, a self-hosted, Netflix-style media server for your own movies, TV shows, music and more.
 
-## Latest: 1.13.0
+## Latest: 1.14.0
 
-- [Windows](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.13.0/HomeFlix-1.13.0-Windows.zip)
-- [Linux Mint / Ubuntu / Debian](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.13.0/HomeFlix-1.13.0-LinuxMint.tar.gz)
-- [Other Linux](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.13.0/HomeFlix-1.13.0-Linux.tar.gz)
-- [Android app](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.13.0/HomeFlix-1.13.0-Android.apk)
-- [Roku app](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.13.0/HomeFlix-1.13.0-Roku.zip) ([how to install](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.13.0/HomeFlix-1.13.0-Roku-INSTALL.txt))
-- [Samsung TV app](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.13.0/HomeFlix-1.13.0-Samsung.zip) ([how to install](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.13.0/HomeFlix-1.13.0-Samsung-INSTALL.txt))
+- [Windows](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.14.0/HomeFlix-1.14.0-Setup.exe)
+- [Linux Mint / Ubuntu / Debian](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.14.0/HomeFlix-1.14.0-LinuxMint.tar.gz)
+- [Other Linux](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.14.0/HomeFlix-1.14.0-Linux.tar.gz)
+- [Android app](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.13.0/HomeFlix-1.13.0-Android.apk) (1.13.0; no Android changes in 1.14.0)
+- [Roku app](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.14.0/HomeFlix-1.14.0-Roku.zip) ([how to install](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.14.0/HomeFlix-1.14.0-Roku-INSTALL.txt))
+- [Samsung TV app](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.14.0/HomeFlix-1.14.0-Samsung.zip) ([how to install](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.14.0/HomeFlix-1.14.0-Samsung-INSTALL.txt))
 
 Older versions are in the [downloads](downloads) folder.
 
@@ -17,7 +17,8 @@ Each version has its own folder under `downloads/`.
 
 | File | For |
 |---|---|
-| `HomeFlix-x.y.z-Windows.zip` | Windows 10/11. Unzip, run `Setup-HomeFlix.bat` once, then `Start-HomeFlix.bat`. |
+| `HomeFlix-x.y.z-Setup.exe` | Windows 10/11 (from 1.14.0). Run it and follow the steps. If Windows says it does not recognise the app, choose More info, then Run anyway. |
+| `HomeFlix-x.y.z-Windows.zip` | Windows, 1.13.0 and older. Unzip, run `Setup-HomeFlix.bat` once, then `Start-HomeFlix.bat`. These copies still update with one click. |
 | `HomeFlix-x.y.z-LinuxMint.tar.gz` | Linux Mint, Ubuntu and Debian (64-bit PC). Extract, then `sudo ./install.sh`. |
 | `HomeFlix-x.y.z-Linux.tar.gz` | Other Linux distributions (Fedora, Arch, openSUSE, Raspberry Pi OS…). Extract, then `sudo ./install.sh`. |
 | `HomeFlix-x.y.z-Android.apk` | The Android app (phones, tablets, Android TV). Your server also offers it under Account → Android app. |
