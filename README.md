@@ -2,12 +2,19 @@
 
 Downloads for **HomeFlix**, a self-hosted, Netflix-style media server for your own movies, TV shows, music and more.
 
-## Latest: 1.14.0
+## HomeFlix is now Streamertail
+
+From version 2.0.0, HomeFlix is called **Streamertail**. New downloads are at **[lignumware/streamertail-releases](https://github.com/lignumware/streamertail-releases)**.
+
+If you already run HomeFlix 1.7.0 or newer, there is nothing to download: open **Admin → Updates** and install 2.0.0 with one click. Your users, libraries, watch history, settings and license are kept, and later updates come from the new address by themselves.
+
+## Last version under the old name: 1.14.0
 
 - [Windows](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.14.0/HomeFlix-1.14.0-Setup.exe)
 - [Linux Mint / Ubuntu / Debian](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.14.0/HomeFlix-1.14.0-LinuxMint.tar.gz)
 - [Other Linux](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.14.0/HomeFlix-1.14.0-Linux.tar.gz)
-- [Android app](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.13.0/HomeFlix-1.13.0-Android.apk) (1.13.0; no Android changes in 1.14.0)
+- [Android app](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.13.0/HomeFlix-1.13.0-Android.apk)
+ (1.13.0; no Android changes in 1.14.0)
 - [Roku app](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.14.0/HomeFlix-1.14.0-Roku.zip) ([how to install](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.14.0/HomeFlix-1.14.0-Roku-INSTALL.txt))
 - [Samsung TV app](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.14.0/HomeFlix-1.14.0-Samsung.zip) ([how to install](https://github.com/Vengali-2k26/homeflix-releases/raw/main/downloads/1.14.0/HomeFlix-1.14.0-Samsung-INSTALL.txt))
 
